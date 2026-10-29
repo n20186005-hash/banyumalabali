@@ -1,0 +1,13 @@
+---
+import TopicPage from '../components/TopicPage.astro';
+import { TOPICS, getTopic } from '../data/topics.ts';
+
+export function getStaticPaths() {
+  return TOPICS.filter((t) => !t.slug.includes('/')).map((t) => ({ params: { topic: t.slug } }));
+}
+
+const { topic } = Astro.params;
+const t = getTopic(topic as string);
+if (!t) return Astro.redirect('/404');
+---
+<TopicPage topic={t} />

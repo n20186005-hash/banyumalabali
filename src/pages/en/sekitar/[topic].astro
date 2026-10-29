@@ -1,0 +1,15 @@
+---
+import TopicPage from '../../../components/TopicPage.astro';
+import { TOPICS, getTopic } from '../../../data/topics.ts';
+
+export function getStaticPaths() {
+  return TOPICS.filter((t) => t.slug.startsWith('sekitar/')).map((t) => ({
+    params: { topic: t.slug.replace('sekitar/', '') },
+  }));
+}
+
+const { topic } = Astro.params;
+const t = getTopic('sekitar/' + (topic as string), 'en');
+if (!t) return Astro.redirect('/404');
+---
+<TopicPage topic={t} locale="en" />
