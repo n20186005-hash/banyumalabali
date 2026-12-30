@@ -1,0 +1,21 @@
+article aside a.offer[rel~="sponsored"] {
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 64px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  padding: .75rem;
+  border-radius: .8rem;
+  background-color: #123b32;
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+article aside a.offer[rel~="sponsored"]:focus-visible {
+  outline: 3px solid #974712;
+  outline-offset: 4px;
+}
