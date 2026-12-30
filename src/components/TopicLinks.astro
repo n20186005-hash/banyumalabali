@@ -21,6 +21,7 @@ const kicker = locale === 'en' ? 'Topic guides' : 'Panduan topik';
     <p class="eyebrow text-[#5d7f5b]">{kicker}</p>
     <h2 class="mt-3 font-serif text-4xl">{heading}</h2>
     <p class="mt-4 max-w-3xl leading-7">{sub}</p>
+    <a class="mt-5 inline-block font-semibold underline" href={prefix + 'rute/munduk-wanagiri-map/'}>{locale === 'en' ? 'Munduk and Wanagiri map · Five day trip ideas' : 'Peta Munduk dan Wanagiri · Lima pilihan perjalanan'}</a>
     <div class="mt-9 space-y-10">
       {groups.map((g) => (
         <div>
